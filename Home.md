@@ -2,6 +2,6 @@
 
 # Welcome to the learn-python wiki!
 
-Learning Python with Code
+_**Learning Python with Code**_
 
 </div>
