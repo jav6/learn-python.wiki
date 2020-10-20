@@ -1,6 +1,6 @@
 <div align="center">
 
-# Welcome to the learn-python wiki!
+# Learn Python wiki!
 
 _**Learning Python with Code**_
 
